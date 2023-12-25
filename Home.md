@@ -16,5 +16,5 @@
 - **Designed for Paragraph Text**: Ideal for text outputs from language models or similar sources. Not suitable for non-paragraph text like tables or code.
 - **Regular Expressions Used**:
   - Replaces line breaks (`\\r\\n`) with a single space: `re.sub(r'[\\r\\n]', ' ', text)`
-  - Converts every four spaces to two newlines (`\\n\\n`): `re.sub(r'    ', '\\n\\n', text)`
+  - Converts every two spaces to two newlines (`\\n\\n`): `re.sub(r'  ', '\\n\\n', text)`
   - Note: These regex operations are tailored for paragraph text and may alter other text formats unexpectedly.
